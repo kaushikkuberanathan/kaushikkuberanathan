@@ -25,7 +25,7 @@ I'm a Lead Product Manager in Atlanta, working on customer experience at Spectru
 | Product Leadership | Platform Scale | Growth & Efficiency | Transformation |
 | --- | ---: | ---: | ---: |
 | **15+ years** across digital products and enterprise platforms | **5M+ monthly active users** | **32% YoY revenue growth**, **4× order growth** | **75% reduction** in title-processing turnaround time |
-| B2B, B2C, mobile, commerce, marketplace and operational products | Cox Residential and Business apps | ~**96% digital containment** | Led a **$35M enterprise cloud transformation** |
+| B2B, B2C, mobile, commerce, marketplace and operational products | Cox Residential and Business apps |  | Led a **$35M enterprise cloud transformation** |
 
 *Full breakdown of scope, outcomes, and regulated-experience work → [portfolio](https://kaushikkuberanathan.github.io/).*
 
@@ -51,15 +51,7 @@ Built to solve a problem I have every week as a coach: build a fair, constraint-
 
 AI is a decision-support and execution layer, not a replacement for judgment: research synthesis, requirements refinement, documentation, prototyping, and software development support. **AI should amplify human judgment — not hide or replace it.** I practice that on [Dugout Lineup](https://dugoutlineup.com/).
 
----
-
-## CI Cost Controls
-
-I use a shared policy across my existing and future projects to keep GitHub Actions, hosting automation, and AI-assisted development costs low: validate locally, batch updates, keep supported draft checks cheap, reuse valid evidence, and keep profiling opt-in.
-
-**[CI cost-control policy and review guide](docs/CI_COST_CONTROLS.md)** · Baseline **v7** · Policy revision **December 5, 2026**.
-
-The guide covers the controls, how to review spend, and how to distinguish estimates from measured savings. Each repository's own instructions and release gates remain authoritative.
+I also keep AI-assisted builds lean with a shared [CI cost-control policy](docs/CI_COST_CONTROLS.md).
 
 ---
 
