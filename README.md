@@ -53,6 +53,16 @@ AI is a decision-support and execution layer, not a replacement for judgment: re
 
 ---
 
+## CI Cost Controls
+
+I use a shared policy across my existing and future projects to keep GitHub Actions, hosting automation, and AI-assisted development costs low: validate locally, batch updates, keep supported draft checks cheap, reuse valid evidence, and keep profiling opt-in.
+
+**[CI cost-control policy and review guide](docs/CI_COST_CONTROLS.md)** · Baseline **v7** · Policy revision **December 5, 2026**.
+
+The guide covers the controls, how to review spend, and how to distinguish estimates from measured savings. Each repository's own instructions and release gates remain authoritative.
+
+---
+
 ## Toolkit
 
 `Product Strategy` · `Roadmaps` · `Discovery` · `KPI Design` · `Adobe Analytics` · `Pendo` · `Power BI` · `Supabase` · `REST APIs` · `React` · `Vite` · `Node.js` · `Express` · `Vercel` · `Render` · `GitHub Actions` · `Claude Code`
