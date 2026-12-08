@@ -17,10 +17,6 @@ I'm a Lead Product Manager in Atlanta, working on customer experience at Spectru
     <img src="https://img.shields.io/badge/Open_Locado-0F3D2E?style=for-the-badge" alt="Locado">
   </a>
   &nbsp;
-  <a href="https://locado.app/">
-    <img src="https://img.shields.io/badge/Open_Locado_%28sign--in_required%29-2B5DA8?style=for-the-badge" alt="Locado (sign-in required)">
-  </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/kaushikkumarkuberanathan/">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
