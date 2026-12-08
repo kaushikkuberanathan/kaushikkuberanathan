@@ -6,19 +6,19 @@ I'm a Lead Product Manager in Atlanta, working on customer experience at Spectru
 
 <p>
   <a href="https://kaushikkuberanathan.github.io/">
-    <img src="https://img.shields.io/badge/View_Product_Portfolio-172033?style=for-the-badge" alt="Product Portfolio">
+    <img src="assets/badges/portfolio.svg" alt="Product Portfolio">
   </a>
   &nbsp;
   <a href="https://dugoutlineup.com/">
-    <img src="https://img.shields.io/badge/Try_Dugout_Lineup-1F6F43?style=for-the-badge" alt="Dugout Lineup">
+    <img src="assets/badges/dugout-lineup.svg" alt="Dugout Lineup">
   </a>
   &nbsp;
   <a href="https://locado.app/">
-    <img src="https://img.shields.io/badge/Open_Locado-0F3D2E?style=for-the-badge" alt="Locado">
+    <img src="assets/badges/locado.svg" alt="Locado">
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/kaushikkumarkuberanathan/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn">
   </a>
 </p>
 
