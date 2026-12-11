@@ -56,7 +56,7 @@ Built for the dugout: weak signal, a phone that falls asleep, two minutes before
 
 Locado is a shared household inventory. Anyone at home can see what the household owns and where it lives, across property, rooms, spots, and items, with QR labels. Quick add by room, plus flags for duplicates, items running low, and items that need a check. The goal is simple: if you know what you are looking for, Locado should tell you whether you have it and where it is in under 10 seconds.
 
-*Live at [locado.app](https://locado.app/). Sign-in required. [kaushikkuberanathan/locado](https://github.com/kaushikkuberanathan/locado).*
+*Live at [locado.app](https://locado.app/). Sign-in required. [kaushikkuberanathan/locado-app](https://github.com/kaushikkuberanathan/locado-app).*
 
 ---
 
