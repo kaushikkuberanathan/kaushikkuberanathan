@@ -2,7 +2,9 @@
 
 ### Lead Product Manager, Customer Experience · Spectrum / Charter
 
-I'm a Lead Product Manager in Atlanta, working on customer experience at Spectrum since the 2026 Cox-Charter combination. Before that I led digital product work at Cox, across consumer and business platforms at multi-million monthly active user scale. On my own time I build practical products, including Dugout Lineup and Locado.
+I work on the moments where customers get stuck: signing in, paying a bill, finding the right screen after two companies become one. On my own time I build two live products for problems I see every week: Dugout Lineup (youth baseball) and Locado (household inventory).
+
+I'm a Lead Product Manager in Atlanta, working on customer experience at Spectrum since the 2026 Cox-Charter combination. Before that I led digital product work at Cox, across consumer and business platforms at multi-million monthly active user scale.
 
 <p>
   <a href="https://kaushikkuberanathan.github.io/">
@@ -44,30 +46,33 @@ I'm a Lead Product Manager in Atlanta, working on customer experience at Spectru
 
 **A mobile-first lineup and game-coordination platform for youth baseball and softball.**
 
-Built to solve a problem I have every week as a coach: build a fair, constraint-aware lineup in under two minutes before first pitch. That includes bench rotations, position variety, absences, and league rules. It is AI-assisted product development, with a production Supabase backend, PR ship gates, and release governance.
+Built for the dugout: weak signal, a phone that falls asleep, two minutes before first pitch. Recent releases (42 tagged since September): edits made offline sync later, 'Saved' appears only once it really saved, you can undo a deleted game, and you can mark a player out for just one game.
 
-*Live at [dugoutlineup.com](https://dugoutlineup.com/).*
+*Live at [dugoutlineup.com](https://dugoutlineup.com/). [kaushikkuberanathan/dugout-lineup](https://github.com/kaushikkuberanathan/dugout-lineup).*
 
 ### Locado
 
 **A smarter way to organize your home and find what you need.**
 
-Locado is a shared household inventory. Anyone at home can see what the household owns and where it lives, across property, rooms, spots, and items, with QR labels. The goal is simple: if you know what you are looking for, Locado should tell you whether you have it and where it is in under 10 seconds.
+Locado is a shared household inventory. Anyone at home can see what the household owns and where it lives, across property, rooms, spots, and items, with QR labels. Quick add by room, plus flags for duplicates, items running low, and items that need a check. The goal is simple: if you know what you are looking for, Locado should tell you whether you have it and where it is in under 10 seconds.
 
-*Live at [locado.app](https://locado.app/). Sign-in required.*
+*Live at [locado.app](https://locado.app/). Sign-in required. [kaushikkuberanathan/locado](https://github.com/kaushikkuberanathan/locado).*
 
 ---
 
 ## Also
 
 - **[Product Portfolio](https://kaushikkuberanathan.github.io/)** is the deeper view: enterprise impact, regulated-experience work, leadership philosophy, and career history.
-- **[AI Career Strategy Team](https://chatgpt.com/g/g-69149958111c81918774f96ef886d90e-kaushik-s-career-strategy-team)** looks at career decisions through recruiter, HR business partner, and career-brand lenses.
 
 ---
 
 ## How I use AI
 
 AI is a decision-support and execution layer, not a replacement for judgment. I use it for research synthesis, requirements refinement, documentation, prototyping, and software development support. **AI should amplify human judgment, not hide or replace it.** I practice that on [Dugout Lineup](https://dugoutlineup.com/) and [Locado](https://locado.app/).
+
+Read first, draft second, write only with approval.
+
+I also keep AI-assisted builds lean with a shared [CI cost-control policy](docs/CI_COST_CONTROLS.md).
 
 ---
 
