@@ -2,9 +2,9 @@
 
 ### Lead Product Manager, Customer Experience · Spectrum / Charter
 
-I work on the moments where customers get stuck: signing in, paying a bill, finding the right screen after two companies become one. On my own time I build two live products for problems I see every week: Dugout Lineup (youth baseball) and Locado (household inventory).
+At Spectrum, I work on the moments when customers get stuck signing in, paying a bill, or finding a familiar feature. I’m based in Atlanta and joined Spectrum through the 2026 Cox-Charter combination. At Cox, I led digital product work on consumer and business platforms used by millions each month.
 
-I'm a Lead Product Manager in Atlanta, working on customer experience at Spectrum since the 2026 Cox-Charter combination. Before that I led digital product work at Cox, across consumer and business platforms at multi-million monthly active user scale.
+I also built and launched two mobile-first products on my own. Dugout Lineup helps volunteer coaches manage playing time. Locado helps households find what they own and plan what to buy. I use AI to prototype, build, and test improvements to both.
 
 <p>
   <a href="https://kaushikkuberanathan.github.io/">
@@ -44,17 +44,21 @@ I'm a Lead Product Manager in Atlanta, working on customer experience at Spectru
 
 ### Dugout Lineup
 
-**A mobile-first lineup and game-coordination platform for youth baseball and softball.**
+**A mobile-first lineup planner for youth baseball and softball coaches.**
 
-Built for the dugout: weak signal, a phone that falls asleep, two minutes before first pitch. Recent releases (42 tagged since September): edits made offline sync later, 'Saved' appears only once it really saved, you can undo a deleted game, and you can mark a player out for just one game.
+Coaching my 8U team taught me how much can change between games of a doubleheader. A player who misses the first game may be there for the second. I built Dugout so a coach can mark that player out for just one game.
+
+If a lineup would put the same player on the bench twice, Dugout warns the coach before they finalize it. The coach still makes the call. Since launch, I’ve also improved offline syncing, scoring recovery, and privacy.
 
 *Live at [dugoutlineup.com](https://dugoutlineup.com/). [kaushikkuberanathan/dugout-lineup](https://github.com/kaushikkuberanathan/dugout-lineup).*
 
 ### Locado
 
-**A smarter way to organize your home and find what you need.**
+**A shared inventory and shopping list for your household.**
 
-Locado is a shared household inventory. Anyone at home can see what the household owns and where it lives, across property, rooms, spots, and items, with QR labels. Quick add by room, plus flags for duplicates, items running low, and items that need a check. The goal is simple: if you know what you are looking for, Locado should tell you whether you have it and where it is in under 10 seconds.
+“Do we have it, and where did we put it?” My goal with Locado is to answer that question in under 10 seconds. You can search by voice in the browser, scan an item with your camera, or scan a QR label.
+
+I’ve since added shared shopping lists. When you use the last of the coffee, you can add it to the list for whoever shops next. Households can organize items with tags and set need-by dates.
 
 *Live at [locado.app](https://locado.app/). Sign-in required. [kaushikkuberanathan/locado-app](https://github.com/kaushikkuberanathan/locado-app).*
 
