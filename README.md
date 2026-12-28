@@ -50,6 +50,8 @@ Coaching my 8U team taught me how much can change between games of a doubleheade
 
 If a lineup would put the same player on the bench twice, Dugout warns the coach before they finalize it. The coach still makes the call. Since launch, I’ve also improved offline syncing, scoring recovery, and privacy.
 
+Anyone can try editing a demo lineup right away without creating an account.
+
 *Live at [dugoutlineup.com](https://dugoutlineup.com/). [kaushikkuberanathan/dugout-lineup](https://github.com/kaushikkuberanathan/dugout-lineup).*
 
 ### Locado
