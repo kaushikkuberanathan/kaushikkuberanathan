@@ -7,7 +7,7 @@ At Spectrum, I work on the moments when customers get stuck signing in, paying a
 I also built and launched two mobile-first products on my own. Dugout Lineup helps volunteer coaches manage playing time. Locado helps households find what they own and plan what to buy. I use AI to prototype, build, and test improvements to both.
 
 <p>
-  <a href="https://kaushikkuberanathan.github.io/">
+  <a href="https://kaushikkuberanathan.github.io/?ref=github">
     <img src="assets/badges/portfolio.svg" alt="Product Portfolio">
   </a>
   &nbsp;
@@ -36,7 +36,7 @@ I also built and launched two mobile-first products on my own. Dugout Lineup hel
 
 **Transformation.** Earlier in my career, I led a large-scale enterprise cloud program, and substantially cut title-processing turnaround time.
 
-*Full breakdown of scope, outcomes, and regulated-experience work is on the [portfolio](https://kaushikkuberanathan.github.io/).*
+*Full breakdown of scope, outcomes, and regulated-experience work is on the [portfolio](https://kaushikkuberanathan.github.io/?ref=github).*
 
 ---
 
@@ -68,7 +68,7 @@ I’ve since added shared shopping lists. When you use the last of the coffee, y
 
 ## Also
 
-- **[Product Portfolio](https://kaushikkuberanathan.github.io/)** is the deeper view: enterprise impact, regulated-experience work, leadership philosophy, and career history.
+- **[Product Portfolio](https://kaushikkuberanathan.github.io/?ref=github)** is the deeper view: enterprise impact, regulated-experience work, leadership philosophy, and career history.
 
 ---
 
